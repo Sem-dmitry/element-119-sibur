@@ -1,0 +1,14 @@
+catboost
+matplotlib
+mordred
+numpy
+optuna
+pandas
+pyarrow
+rdkit-pypi
+scikit-learn
+seaborn
+tensorboard
+torch
+tqdm
+transformers
